@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="52" viewBox="0 0 900 52" role="img" aria-label="01 / Sobre"><title>01 / Sobre</title><style>text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}@keyframes piscar{50%{opacity:0}} .piscar{animation:piscar 1s steps(1) infinite}</style>
+    <rect x="0.5" y="0.5" width="899" height="51" rx="10" fill="#14111d" stroke="#2a2438"/>
+    <rect x="0" y="12" width="4" height="28" rx="2" fill="#8b5cf6"/>
+    <text x="22" y="31" class="mono" font-size="13" font-weight="700" fill="#8b5cf6">01</text>
+    <text x="60" y="31" class="mono" font-size="14">
+      <tspan fill="#ff6b6b">smalanchino@github</tspan><tspan fill="#8a83a0">:~$ </tspan><tspan fill="#ece8f5" font-weight="700">whoami</tspan>
+    </text>
+    <rect x="308" y="18" width="9" height="17" fill="#8b5cf6" class="piscar"/>
+    <text x="876" y="31" text-anchor="end" class="mono" font-size="11" fill="#57516a" letter-spacing="3">SOBRE</text></svg>

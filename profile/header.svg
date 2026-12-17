@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280" role="img" aria-label="Sara Malanchino — Graduanda em Análise e Desenvolvimento de Sistemas"><title>Sara Malanchino — Graduanda em Análise e Desenvolvimento de Sistemas</title><style>text{font-family:'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif} .mono{font-family:'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace}@keyframes piscar{50%{opacity:0}} .piscar{animation:piscar 1s steps(1) infinite}</style>
+    <defs>
+      <radialGradient id="brilhoRoxo" cx="0.15" cy="0" r="0.7">
+        <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
+        <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+      </radialGradient>
+      <radialGradient id="brilhoVermelho" cx="0.95" cy="1" r="0.6">
+        <stop offset="0" stop-color="#ef4444" stop-opacity="0.22"/>
+        <stop offset="1" stop-color="#ef4444" stop-opacity="0"/>
+      </radialGradient>
+      <linearGradient id="degradeNome" x1="0" x2="1">
+        <stop offset="0" stop-color="#c4b5fd"/>
+        <stop offset="1" stop-color="#8b5cf6"/>
+      </linearGradient>
+      <pattern id="pontinhos" width="22" height="22" patternUnits="userSpaceOnUse">
+        <circle cx="2" cy="2" r="1" fill="#ffffff" fill-opacity="0.05"/>
+      </pattern>
+      <clipPath id="cantos"><rect width="900" height="280" rx="14"/></clipPath>
+      <clipPath id="digitando">
+        <rect x="58" y="172" height="26" width="0">
+          <animate attributeName="width" values="0;340;340;0" keyTimes="0;0.35;0.85;1"
+                   dur="6s" repeatCount="indefinite"/>
+        </rect>
+      </clipPath>
+    </defs>
+    <g clip-path="url(#cantos)">
+      <rect width="900" height="280" fill="#0d0b14"/>
+      <rect width="900" height="280" fill="url(#pontinhos)"/>
+      <rect width="900" height="280" fill="url(#brilhoRoxo)"/>
+      <rect width="900" height="280" fill="url(#brilhoVermelho)"/>
+      
+    <circle cx="44" cy="40" r="4" fill="#4ade80" class="piscar"/>
+    <text x="56" y="44" class="mono" font-size="12" fill="#8a83a0">~/smalanchino  ·  online</text>
+
+    <text x="38" y="118" font-size="58" font-weight="800" letter-spacing="-2">
+      <tspan fill="#ffffff">Sara</tspan>
+      <tspan fill="url(#degradeNome)">Malanchino</tspan>
+    </text>
+
+    <rect x="40" y="134" width="120" height="4" rx="2" fill="#8b5cf6"/>
+    <rect x="166" y="134" width="34" height="4" rx="2" fill="#ef4444"/>
+
+    <text x="40" y="164" class="mono" font-size="10.5" fill="#c4b5fd" letter-spacing="1.8">GRADUANDA EM ANÁLISE E DESENVOLVIMENTO DE SISTEMAS</text>
+
+    <text x="40" y="192" class="mono" font-size="15" font-weight="700" fill="#ef4444">›</text>
+    <text x="62" y="192" class="mono" font-size="15" fill="#ece8f5" clip-path="url(#digitando)">criando máquinas virtuais no Linux</text>
+
+    <text x="40" y="236" class="mono" font-size="10" fill="#57516a" letter-spacing="2.5">LINUX  ·  BANCO DE DADOS  ·  AWS  ·  PYTHON</text>
+      
+    <rect x="530" y="52" width="345" height="182" rx="10" fill="#0a0810" fill-opacity="0.85" stroke="#2a2438"/>
+    <rect x="530" y="52" width="345" height="30" rx="10" fill="#16121f"/>
+    <rect x="530" y="72" width="345" height="10" fill="#16121f"/>
+    <circle cx="548" cy="67" r="5" fill="#ff5f57"/>
+    <circle cx="564" cy="67" r="5" fill="#febc2e"/>
+    <circle cx="580" cy="67" r="5" fill="#28c840"/>
+    <text x="702.5" y="71" text-anchor="middle" class="mono" font-size="11" fill="#8a83a0">sara.py</text><text x="546" y="106" class="mono" font-size="11" fill="#57516a">1</text><text x="566" y="106" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#ff6b6b">sara</tspan><tspan fill="#8a83a0"> = {</tspan></text><text x="546" y="128" class="mono" font-size="11" fill="#57516a">2</text><text x="566" y="128" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#8a83a0">    </tspan><tspan fill="#c4b5fd">"curso"</tspan><tspan fill="#8a83a0">: </tspan><tspan fill="#ece8f5">&quot;ADS · 2º semestre&quot;</tspan><tspan fill="#8a83a0">,</tspan></text><text x="546" y="150" class="mono" font-size="11" fill="#57516a">3</text><text x="566" y="150" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#8a83a0">    </tspan><tspan fill="#c4b5fd">"agora"</tspan><tspan fill="#8a83a0">: </tspan><tspan fill="#ece8f5">&quot;Assistente de projetos&quot;</tspan><tspan fill="#8a83a0">,</tspan></text><text x="546" y="172" class="mono" font-size="11" fill="#57516a">4</text><text x="566" y="172" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#8a83a0">    </tspan><tspan fill="#c4b5fd">"estudando"</tspan><tspan fill="#8a83a0">: </tspan><tspan fill="#ece8f5">[&quot;Linux&quot;, &quot;VMs&quot;, &quot;AWS&quot;]</tspan><tspan fill="#8a83a0">,</tspan></text><text x="546" y="194" class="mono" font-size="11" fill="#57516a">5</text><text x="566" y="194" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#8a83a0">    </tspan><tspan fill="#c4b5fd">"evoluindo"</tspan><tspan fill="#8a83a0">: </tspan><tspan fill="#ece8f5">True</tspan><tspan fill="#8a83a0">,</tspan></text><text x="546" y="216" class="mono" font-size="11" fill="#57516a">6</text><text x="566" y="216" class="mono" font-size="11.5" xml:space="preserve"><tspan fill="#8a83a0">}</tspan></text>
+    </g>
+    <rect x="0.5" y="0.5" width="899" height="279" rx="14" fill="none" stroke="#2a2438"/></svg>
