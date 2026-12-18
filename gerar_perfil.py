@@ -23,7 +23,7 @@ DADOS = {
 
     # linhas da "janela de código" do header (chave, valor)
     "codigo": [
-        ("curso", '"ADS · 2º semestre"'),
+        ("curso", '"ADS · 3º semestre"'),
         ("agora", '"Assistente de projetos"'),
         ("estudando", '["Linux", "VMs", "AWS"]'),
         ("evoluindo", "True"),
@@ -38,7 +38,7 @@ DADOS = {
     ),
     "linhas": [
         ("AGORA", "Assistente de projetos"),
-        ("ESTUDO", "Análise e Desenvolvimento de Sistemas · 2º semestre"),
+        ("ESTUDO", "Análise e Desenvolvimento de Sistemas · 3º semestre"),
         ("CONSTRUINDO", "Projetos em Linux no bootcamp da DIO"),
         ("APRENDENDO", "Máquinas virtuais, bancos de dados e AWS"),
         ("IDIOMAS", "Português nativo · Inglês básico"),
